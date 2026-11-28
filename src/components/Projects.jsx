@@ -51,6 +51,23 @@ const projects = [
         { role: "Application Mobile Android", desc: "Interface de commande ergonomique connectée via un module Bluetooth[cite: 8, 9]." }
       ]
     }
+  },
+  {
+    id: "04",
+    title: "NURU PV",
+    category: "Logiciel de Dimensionnement Solaire",
+    desc: "Application de calcul et d'ingénierie pour le dimensionnement de centrales solaires photovoltaïques autonomes et hybrides.",
+    tech: ["Flutter", "Dart", "PDF", "Énergie"],
+    image: "/nuru_pv.png",
+    hasDetails: true,
+    details: {
+      overview: "NURU PV est un logiciel métier complet basé sur le Guide de dimensionnement de centrales solaires. Il permet d'automatiser tous les calculs électriques et de générer des rapports PDF professionnels en un clic.",
+      roles: [
+        { role: "Moteur de Calcul Physique", desc: "Application des formules du guide (F1 à F38) pour les panneaux, batteries, câbles et régulateurs MPPT selon la technologie choisie (LiFePO4, Plomb, etc.)." },
+        { role: "Gestion des Sites & API", desc: "Intégration de l'API Open-Meteo et Open-Elevation pour récupérer l'ensoleillement (PSH) et les coordonnées GPS exactes du lieu d'installation." },
+        { role: "Génération de Rapport PDF", desc: "Exportation automatique de la nomenclature complète, des résultats de calculs, des contrôles de cohérence et du budget estimatif au format PDF." }
+      ]
+    }
   }
 ];
 
